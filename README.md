@@ -1,1 +1,1 @@
-CH AI relay
+CH AI relay (CORS streaming proxy).
